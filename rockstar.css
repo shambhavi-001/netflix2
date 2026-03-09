@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+:root{
+    --sambhavi:green;
+}
+
+
+
+
+main{
+    width: 100%;
+}
+.section1{
+width: 100%;
+height:100vh;
+position: relative;
+overflow: hidden;
+background-color: var(--sambhavi);
+position:sticky;
+top:0;
+display: flex;
+justify-content: center;
+align-items: center;
+z-index: -1;
+}
+.section2{
+    width: 100%;
+    height: 100vh;
+       --aditi:yellow;
+    background-color: var(--aditi);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+footer{
+    width: 100%;
+    height: 100vh;
+    background-color:var(--sambhavi);
+  
+}
